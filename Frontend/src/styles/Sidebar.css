@@ -1,0 +1,38 @@
+.sidebar {
+    background-color: #146C43;
+    width: 5rem;
+    min-width: 5rem;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    align-self: flex-start;
+}
+
+.sidebar a {
+    border-radius: 25%;
+    color: white;
+}
+.sidebar a:active,
+.sidebar a:hover {
+    background-color: #0F5132 !important;
+    border: none !important;
+    color: lightgreen;
+
+}
+
+.sidebar a.active {
+    background-color: #DCE9E3;
+    color: black;
+}
+.sidebar a.active:hover {
+    background-color: #0F5132 !important;
+    border: none !important;
+    color: lightgreen;
+}
+
+.sidebar .dashboard-icon.active {
+    background-color: #DCE9E3 !important;
+    color: black !important;
+}
+
+

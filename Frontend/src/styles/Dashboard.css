@@ -1,0 +1,19 @@
+.dashboard {
+    background-color: #F5F5F5;
+}
+
+.btn {
+    font-size: 12px !important;
+}
+.nextTripBody {
+    background-color: #146C43;
+    border-radius: 12px;
+
+}
+.statcard {
+    background-color: white;
+    border-radius: 12px;
+}
+.nonexttrip{
+    letter-spacing: 6px;
+}

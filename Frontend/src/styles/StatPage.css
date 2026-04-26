@@ -1,0 +1,11 @@
+.statPage {
+    background-color: #F5F5F5;
+}
+.statCard {
+    border-radius: 12px;
+    background-color: white;
+}
+hr {
+    width: 50%
+}
+

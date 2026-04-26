@@ -1,0 +1,53 @@
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-eye {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+
+.btn-primary{
+    background-color: #146C43   !important;
+    border: none !important;
+}
+
+.btn-primary:hover {
+    background-color: #0F5132 !important;
+    border: none !important;
+
+
+}
+.card {
+    border: none !important;
+    border-radius: 0 !important;
+    background: #f0f0f0 !important;
+}
+
+.card-body {
+    background: #f0f0f0;
+}
+.form-container {
+    max-width: 400px;
+    width: 100%;
+    padding: 40px;
+}
+
+.login-right {
+    background: #fafafa;
+}
+
+.form-container a {
+    color: #146C43 !important;
+}
+.form-container a:hover {
+    color: darkgreen !important;
+}
+.form-container a:active {
+    color: lightgreen !important;
+}

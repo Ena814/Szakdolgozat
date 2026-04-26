@@ -1,0 +1,10 @@
+# Backend
+Backend/target/
+Backend/.idea/
+Backend/*.iml
+Backend/src/main/resources/application.yaml
+Backend/travelorganizer/
+
+# Frontend
+Frontend/node_modules/
+Frontend/.env

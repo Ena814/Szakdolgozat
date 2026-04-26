@@ -1,0 +1,9 @@
+.dayListItem {
+    background-color: #F5F5F5;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.dayListItem:hover {
+    background-color: #146C43;
+    color: white;
+}
